@@ -1,17 +1,19 @@
-# Bitroid-test (Frontend)
 
-## Структура
-- `index.html` — полная страница (header + content + footer)
-- `content.html` — только `<main>`
-- `components/header.html` — шапка
-- `components/footer.html` — подвал
-- `css/normalize.css`, `css/main.css`
-- `js/main.js`
+## Возможности
 
-## Используемое
-- HTML5 семантика, CSS3 (Flexbox/Grid)
-- normalize.css
-- JS только для интерактивных элементов
-- Микроразметка WebSite + Organization (JSON-LD + footer microdata)
-- Кроссбраузерность: последние версии Chrome, Firefox, Edge, Safari
+- Семантическая вёрстка HTML5 + CSS3 (Flexbox/Grid).
+- Поддержка `title-tag`, HTML5-разметки, кастомного логотипа.
+- Подключение Normalize.css и основных стилей.
+- Микроразметка **WebSite + Organization** (JSON-LD).
+- Готовая структура для интеграции в WordPress.
 
+## Использование
+
+1. Скопировать папку `bitroid-test` в `wp-content/themes/`.
+2. Активировать тему в админке WordPress.
+3. При необходимости добавить лого через «Настройки → Внешний вид → Настроить».
+
+---
+
+- **С примерами без билдера (WP-тема)** — текущая ветка `wp-theme`.
+- **С примерами чистой HTML-вёрстки** — см. основную ветку.
